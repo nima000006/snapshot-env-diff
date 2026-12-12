@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "changed": true,
+  "changes": [
+    {
+      "field": "deviceScaleFactor",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "field": "screenshot.width",
+      "before": 640,
+      "after": 1280
+    },
+    {
+      "field": "screenshot.height",
+      "before": 360,
+      "after": 720
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "snapshot-env-diff",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Compare the environments behind two Playwright screenshots.",
+  "type": "module",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "compare": "node src/cli.ts",
+    "typecheck": "tsc",
+    "test": "node --test test/*.test.ts",
+    "test:browser": "node --test test/*.browser.ts",
+    "demo": "node scripts/demo.ts"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "playwright": "1.57.0",
+    "typescript": "5.9.3"
+  }
+}
