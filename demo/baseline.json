@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "playwrightVersion": "1.57.0",
+  "browser": {
+    "name": "chromium",
+    "version": "158.0.8127.0"
+  },
+  "os": {
+    "platform": "linux",
+    "arch": "x64",
+    "release": "6.18.64"
+  },
+  "viewport": {
+    "width": 640,
+    "height": 360
+  },
+  "deviceScaleFactor": 1,
+  "screenshot": {
+    "width": 640,
+    "height": 360
+  }
+}
